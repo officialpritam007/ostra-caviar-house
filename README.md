@@ -23,4 +23,8 @@ A complete, sell-ready luxury website for a caviar house and tasting salon busin
 
 ## Notes
 
-Prices, statistics and client words are sample content for demonstration and should be replaced with the owner real details before launch.
+Prices, statistics and client words are sample content for demonstration and should be replaced with the owner's real details before launch.
+
+## Edition II
+
+A compare studio for viewing up to three pieces side by side with photographs, prices and add-to-bag, a saved-pieces drawer behind the wishlist hearts, a recently viewed rail that reopens quick view, and bag, wishlist and recently viewed persistence across reloads with a safe fallback for corrupt saved data. Quick-view photographs support swipe and tap-to-zoom, card photographs open quick view, the slash key focuses search, and toast announcements are exposed to assistive technology. Fully responsive, with embedded photographic imagery and no build step: open `index.html` in any modern browser.
